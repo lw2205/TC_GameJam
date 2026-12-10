@@ -1,0 +1,280 @@
+[
+ {
+  "name": "tree_pine_snow_01",
+  "category": "trees",
+  "physics": "static",
+  "mass_kg": 117.0,
+  "colliders": 1,
+  "collider_tris": 24,
+  "wind": true,
+  "tris_lod0": 386,
+  "tris_lod1": 250,
+  "size_m": [
+   2.83,
+   2.84,
+   4.99
+  ],
+  "from_pack": "Stylized Winter & Christmas Pack"
+ },
+ {
+  "name": "tree_pine_small",
+  "category": "trees",
+  "physics": "static",
+  "mass_kg": 16.8,
+  "colliders": 1,
+  "collider_tris": 24,
+  "wind": true,
+  "tris_lod0": 254,
+  "tris_lod1": 164,
+  "size_m": [
+   1.38,
+   1.35,
+   2.09
+  ],
+  "from_pack": "Stylized Winter & Christmas Pack"
+ },
+ {
+  "name": "tree_birch_bare_01",
+  "category": "trees",
+  "physics": "static",
+  "mass_kg": 202.8,
+  "colliders": 1,
+  "collider_tris": 38,
+  "wind": false,
+  "tris_lod0": 522,
+  "tris_lod1": 260,
+  "size_m": [
+   2.4,
+   2.52,
+   4.66
+  ],
+  "from_pack": "Stylized Winter & Christmas Pack"
+ },
+ {
+  "name": "tree_christmas",
+  "category": "trees",
+  "physics": "static",
+  "mass_kg": 43.2,
+  "colliders": 1,
+  "collider_tris": 24,
+  "wind": true,
+  "tris_lod0": 778,
+  "tris_lod1": 388,
+  "size_m": [
+   2.0,
+   1.95,
+   3.59
+  ],
+  "from_pack": "Stylized Winter & Christmas Pack"
+ },
+ {
+  "name": "rock_snow_01",
+  "category": "rocks",
+  "physics": "static",
+  "mass_kg": 948.0,
+  "colliders": 1,
+  "collider_tris": 74,
+  "wind": false,
+  "tris_lod0": 160,
+  "tris_lod1": 104,
+  "size_m": [
+   0.95,
+   1.09,
+   0.85
+  ],
+  "from_pack": "Stylized Winter & Christmas Pack"
+ },
+ {
+  "name": "rock_snow_flat",
+  "category": "rocks",
+  "physics": "static",
+  "mass_kg": 3196.2,
+  "colliders": 1,
+  "collider_tris": 68,
+  "wind": false,
+  "tris_lod0": 160,
+  "tris_lod1": 104,
+  "size_m": [
+   2.63,
+   1.74,
+   0.75
+  ],
+  "from_pack": "Stylized Winter & Christmas Pack"
+ },
+ {
+  "name": "ice_crystals_01",
+  "category": "ice",
+  "physics": "static",
+  "mass_kg": 225.9,
+  "colliders": 1,
+  "collider_tris": 38,
+  "wind": false,
+  "tris_lod0": 190,
+  "tris_lod1": 122,
+  "size_m": [
+   0.85,
+   0.84,
+   0.95
+  ],
+  "from_pack": "Stylized Winter & Christmas Pack"
+ },
+ {
+  "name": "snow_drift_01",
+  "category": "ground",
+  "physics": "static",
+  "mass_kg": 236.4,
+  "colliders": 1,
+  "collider_tris": 64,
+  "wind": false,
+  "tris_lod0": 320,
+  "tris_lod1": 208,
+  "size_m": [
+   2.87,
+   1.8,
+   0.36
+  ],
+  "from_pack": "Stylized Winter & Christmas Pack"
+ },
+ {
+  "name": "bush_snow_round",
+  "category": "plants",
+  "physics": "none",
+  "mass_kg": 0.0,
+  "colliders": 0,
+  "collider_tris": 0,
+  "wind": true,
+  "tris_lod0": 440,
+  "tris_lod1": 220,
+  "size_m": [
+   0.91,
+   0.97,
+   0.78
+  ],
+  "from_pack": "Stylized Winter & Christmas Pack"
+ },
+ {
+  "name": "snowman_01",
+  "category": "props",
+  "physics": "static",
+  "mass_kg": 127.7,
+  "colliders": 1,
+  "collider_tris": 86,
+  "wind": false,
+  "tris_lod0": 550,
+  "tris_lod1": 272,
+  "size_m": [
+   1.36,
+   0.85,
+   1.63
+  ],
+  "from_pack": "Stylized Winter & Christmas Pack"
+ },
+ {
+  "name": "sled",
+  "category": "props",
+  "physics": "dynamic",
+  "mass_kg": 9.9,
+  "colliders": 1,
+  "collider_tris": 44,
+  "wind": false,
+  "tris_lod0": 542,
+  "tris_lod1": 270,
+  "size_m": [
+   1.18,
+   0.47,
+   0.33
+  ],
+  "from_pack": "Stylized Winter & Christmas Pack"
+ },
+ {
+  "name": "log_pile_snow",
+  "category": "props",
+  "physics": "static",
+  "mass_kg": 626.4,
+  "colliders": 1,
+  "collider_tris": 30,
+  "wind": false,
+  "tris_lod0": 272,
+  "tris_lod1": 176,
+  "size_m": [
+   1.6,
+   1.02,
+   0.97
+  ],
+  "from_pack": "Stylized Winter & Christmas Pack"
+ },
+ {
+  "name": "fence_snow",
+  "category": "props",
+  "physics": "static",
+  "mass_kg": 201.7,
+  "colliders": 1,
+  "collider_tris": 44,
+  "wind": false,
+  "tris_lod0": 496,
+  "tris_lod1": 248,
+  "size_m": [
+   2.2,
+   0.21,
+   1.09
+  ],
+  "from_pack": "Stylized Winter & Christmas Pack"
+ },
+ {
+  "name": "lamp_post",
+  "category": "props",
+  "physics": "static",
+  "mass_kg": 390.2,
+  "colliders": 1,
+  "collider_tris": 42,
+  "wind": false,
+  "tris_lod0": 298,
+  "tris_lod1": 188,
+  "size_m": [
+   0.33,
+   0.34,
+   2.91
+  ],
+  "from_pack": "Stylized Winter & Christmas Pack"
+ },
+ {
+  "name": "gift_red",
+  "category": "props",
+  "physics": "dynamic",
+  "mass_kg": 2.4,
+  "colliders": 1,
+  "collider_tris": 44,
+  "wind": false,
+  "tris_lod0": 108,
+  "tris_lod1": 70,
+  "size_m": [
+   0.35,
+   0.35,
+   0.32
+  ],
+  "from_pack": "Stylized Winter & Christmas Pack"
+ },
+ {
+  "name": "creature_penguin",
+  "category": "creatures",
+  "physics": "none",
+  "mass_kg": 0.0,
+  "colliders": 0,
+  "collider_tris": 0,
+  "wind": false,
+  "tris_lod0": 538,
+  "tris_lod1": 538,
+  "animated": true,
+  "animations": [
+   "peng_idle",
+   "peng_waddle",
+   "peng_flap"
+  ],
+  "size_m": [
+   0.48,
+   0.38,
+   0.68
+  ],
+  "from_pack": "Stylized Winter & Christmas Pack"
+ }
+]
