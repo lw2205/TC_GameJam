@@ -1,0 +1,10 @@
+Island Life 113 | Asset Pack Usage Terms
+
+You may use the assets in personal and commercial projects, modify them,
+and use them with AI tools, including for model training. Credit is optional.
+You may include the assets in projects you distribute.
+
+You may not redistribute or resell the assets on their own, including as
+modified standalone files or as part of another reusable asset pack.
+Separately licensed material remains under its included license.
+See NOTICES/Shogun-MIT.txt for the scope of that notice and its terms.

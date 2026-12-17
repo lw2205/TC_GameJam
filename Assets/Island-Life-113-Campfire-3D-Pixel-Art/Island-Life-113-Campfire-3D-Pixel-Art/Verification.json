@@ -1,0 +1,30 @@
+{
+  "asset_id": 113,
+  "distribution_sha256": {
+    "113-Campfire.blend": "fb5fa1b329fefc8541be4a3044d6c2c99141678731b9486e8fae19bed35027d3",
+    "113-Campfire.fbm/flame-gradient-0.png": "5a34c85058aa487efd9bd93a61e265d846b61d2ca0da32e3777fa65637b93e54",
+    "113-Campfire.fbm/flame-gradient-1.png": "5a34c85058aa487efd9bd93a61e265d846b61d2ca0da32e3777fa65637b93e54",
+    "113-Campfire.fbm/flame-gradient-2.png": "5a34c85058aa487efd9bd93a61e265d846b61d2ca0da32e3777fa65637b93e54",
+    "113-Campfire.fbm/flame-gradient-3.png": "5a34c85058aa487efd9bd93a61e265d846b61d2ca0da32e3777fa65637b93e54",
+    "113-Campfire.fbm/flame-gradient-4.png": "67db5ca6274d7830c4b3e304e9078dde5c29198a8b3937e1f74cee8578907906",
+    "113-Campfire.fbm/flame-gradient-5.png": "67db5ca6274d7830c4b3e304e9078dde5c29198a8b3937e1f74cee8578907906",
+    "113-Campfire.fbx": "6e50eda47bd669c14b41ad5b13ee52b33b31aab41aab273fda597aa5ddfc2c31",
+    "113-Campfire.glb": "a81253a608f4e05d33ea58eaf8cd52bf0950e24d195c4c1f245b94b208384eb9",
+    "113-Campfire.gltf": "5b57c69eeafd38091d09231cc128790672c8492fab822cf34bed5e59338be6c5",
+    "Comparison.html": "1a1d80ddc1099c1d90972373c0b7bbb39687fffd6c4dbd996e091c39e4fe1e15"
+  },
+  "source_model_sha256": {
+    "113-Campfire.glb": "a81253a608f4e05d33ea58eaf8cd52bf0950e24d195c4c1f245b94b208384eb9",
+    "113-Campfire.fbx": "bbaab98b5c5c33229fedf703aebdb3e3c03a801438206efbe83b090e161c94b7",
+    "113-Campfire.gltf": "5b57c69eeafd38091d09231cc128790672c8492fab822cf34bed5e59338be6c5",
+    "113-Campfire.blend": "44a7dc8353d6fc20f52c2e5e07d52355f320fc4f24a007f54891ac488d1e2e46"
+  },
+  "embedded_gltf_image_counts": {
+    "glb": 0,
+    "gltf": 0
+  },
+  "notes": [
+    "Blender and FBX local paths were made relative for distribution.",
+    "The GLB, glTF, and comparison HTML are unchanged from the verified source archive."
+  ]
+}
